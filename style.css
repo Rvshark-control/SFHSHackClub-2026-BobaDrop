@@ -24,9 +24,10 @@ img{
 }
 
 .cookieImg{
-    filter:blur(40%)
+    filter:grayscale(40%);
+    transition: filter 0.5 ease;
 }
 
 .cookieImg:hover{
-    filter:blur(0%)
+    filter:grayscale(0%)
 }
