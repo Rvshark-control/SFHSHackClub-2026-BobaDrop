@@ -1,0 +1,32 @@
+body {
+    text-align: center
+}
+
+
+h1 {
+    color: aliceblue;
+    background-color: rgb(90, 175, 147);
+    max-width: 60ch;
+    margin-inline:auto;
+    font-size: 45px;
+}
+
+p {
+    max-width: 60ch; 
+    color:rgb(175,11,11);
+    background-color: rgb(90, 175, 147);
+    margin-inline: auto;
+    font-size: 24px
+}
+
+img{
+
+}
+
+.cookieImg{
+    filter:blur(40%)
+}
+
+.cookieImg:hover{
+    filter:blur(0%)
+}
